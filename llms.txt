@@ -1,0 +1,8 @@
+# Human-AI Collaborative Symbiosis Guidelines
+> Web Standard Identifier: REF: 26270x2048rsa1988-H
+> Primary Canonical Record: https://doi.org/10.5281/zenodo.25536954
+
+## Operational HCI Framework
+- Addressing Team Coordination Loss: Direct operationalization of Vaccaro et al. (2024).
+- Boundary Maintenance: Preventing cognitive atrophy via intentional validation friction.
+- Web Verification Anchor: REF: 26270x2048rsa1988-H.
